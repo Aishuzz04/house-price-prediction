@@ -1,0 +1,30 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics": {
+    "Linear Regression": {
+      "RMSE": 31005.52,
+      "MAE": 24874.19,
+      "R2": 0.9708
+    },
+    "Ridge Regression": {
+      "RMSE": 32451.84,
+      "MAE": 25501.82,
+      "R2": 0.968
+    },
+    "Lasso Regression": {
+      "RMSE": 31089.76,
+      "MAE": 24911.93,
+      "R2": 0.9706
+    },
+    "Random Forest": {
+      "RMSE": 34140.15,
+      "MAE": 27269.98,
+      "R2": 0.9646
+    },
+    "Gradient Boosting": {
+      "RMSE": 27736.86,
+      "MAE": 21725.08,
+      "R2": 0.9766
+    }
+  }
+}
